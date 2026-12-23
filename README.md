@@ -1,4 +1,4 @@
-# nu-dashboard
+# nu-dashboard WIP
 
 A private Moodle dashboard for a Nazarbayev University student. The home page shows upcoming deadlines, confirmed overdue work, enrolled courses, and recent grade updates. Each course has its own assignment list and gradebook.
 
